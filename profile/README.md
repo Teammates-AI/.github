@@ -8,4 +8,4 @@ Official GitHub home of [Teammates.ai](https://teammates.ai). Ready AI teammates
 - **AI Engineer** builds and publishes your website and full-stack app.
 - **AI Co-Founder** turns one sentence into a named, branded business.
 
-**Start here:** [ai-teammates](https://github.com/UktobAI/ai-teammates), the official plugin and MCP server connection · [Connect your AI app](https://teammates.ai/mcp) · [teammates.ai](https://teammates.ai)
+**Start here:** [ai-teammates](https://github.com/Teammates-AI/ai-teammates), the official plugin and MCP server connection · [Connect your AI app](https://teammates.ai/mcp) · [teammates.ai](https://teammates.ai)
